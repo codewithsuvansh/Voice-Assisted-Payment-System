@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VoicePay</string>
+
+    <!-- Common -->
+    <string name="cancel">Cancel</string>
+    <string name="done">Done</string>
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="keep">Keep</string>
+    <string name="try_again">Try again</string>
+    <string name="speak_again">Speak again</string>
+    <string name="settings">Settings</string>
+    <string name="contacts">Contacts</string>
+    <string name="open_contacts">Open contacts</string>
+
+    <!-- Demo Mode -->
+    <string name="demo_banner">DEMO MODE · no real money moves</string>
+    <string name="demo_mode">Demo Mode</string>
+    <string name="demo_mode_on">Demo Mode is ON</string>
+    <string name="demo_mode_off">Demo Mode is OFF</string>
+    <string name="demo_mode_on_description">Payments are simulated. No UPI app is opened and no money is sent. Every result is labelled as simulated.</string>
+    <string name="demo_mode_off_description">Real payments: confirming a payment opens your UPI app, where real money can be sent after you enter your UPI PIN.</string>
+    <string name="demo_voice_reply">After recording, use</string>
+    <string name="demo_reply_real_backend">The real backend (/pay)</string>
+    <string name="demo_reply_confirm">Simulated: payment understood</string>
+    <string name="demo_reply_need_info">Simulated: information missing</string>
+    <string name="demo_reply_contact_not_found">Simulated: contact not found</string>
+    <string name="demo_reply_not_understood">Simulated: not understood</string>
+    <string name="demo_payment_result">Simulated payment result</string>
+    <string name="demo_outcome_success">Success</string>
+    <string name="demo_outcome_failure">Failure</string>
+    <string name="demo_outcome_no_response">No response from UPI app</string>
+    <string name="demo_disable_title">Turn off Demo Mode?</string>
+    <string name="demo_disable_body">After this, confirming a payment opens your real UPI app and real money can be sent.</string>
+    <string name="demo_disable_confirm">Turn off</string>
+    <string name="demo_disable_keep">Keep Demo Mode</string>
+
+    <!-- Language -->
+    <string name="language">Language</string>
+    <string name="language_title">Choose your language</string>
+    <string name="language_hint">Speak in this language when you pay. You can change it later in Settings.</string>
+    <string name="change_language">Change language</string>
+    <string name="settings_backend_url">Backend: %1$s</string>
+
+    <!-- Idle -->
+    <string name="idle_title">Tap and say who to pay</string>
+    <string name="idle_mic_description">Start speaking</string>
+    <string name="idle_example">For example: “Pay 500 rupees to Ramesh”</string>
+    <string name="idle_language">Language: %1$s</string>
+
+    <!-- Listening -->
+    <string name="listening_title">Listening…</string>
+    <string name="listening_hint">Say who to pay and how much. Tap the button when you have finished.</string>
+    <string name="listening_done">Done speaking</string>
+
+    <!-- Processing -->
+    <string name="processing_title">One moment…</string>
+    <string name="processing_demo_payment">Simulating payment…</string>
+    <string name="processing_demo_payment_hint">Demo Mode: no UPI app is opened and no money is sent.</string>
+
+    <!-- Missing information -->
+    <string name="need_info_title">I need a little more information</string>
+    <string name="need_info_hint">Please tap the button and say it again.</string>
+    <string name="need_info_default">Please say who to pay and how much.</string>
+
+    <!-- Confirmation -->
+    <string name="confirm_title">Please check</string>
+    <string name="confirm_pay">Pay</string>
+    <string name="confirm_to">to</string>
+    <string name="confirm_upi_id">UPI ID: %1$s</string>
+    <string name="confirm_read_aloud">Read aloud</string>
+    <string name="confirm_button">Confirm and pay</string>
+    <string name="confirm_button_demo">Confirm (demo)</string>
+    <string name="confirm_demo_notice">Demo Mode: this payment will only be simulated. No money will be sent.</string>
+    <string name="confirm_real_notice">Your UPI app will open next. Enter your UPI PIN only in that app, never here.</string>
+    <string name="confirm_sample_warning">This is a sample contact. It cannot receive real money.</string>
+
+    <!-- Waiting for the UPI app (real payments) -->
+    <string name="awaiting_title">Finish in your UPI app</string>
+    <string name="awaiting_hint">Paying %1$s to %2$s. Enter your UPI PIN in your UPI app.</string>
+    <string name="awaiting_closed">My UPI app has closed</string>
+
+    <!-- Result -->
+    <string name="result_simulated_notice">SIMULATED RESULT. Demo Mode: no real payment was made and no money was sent.</string>
+    <string name="result_success_title">Payment successful</string>
+    <string name="result_success_title_demo">Simulated: payment successful</string>
+    <string name="result_success_body">Your UPI app confirmed that %1$s was paid to %2$s.</string>
+    <string name="result_success_body_demo">This is what a successful payment of %1$s to %2$s would look like.</string>
+    <string name="result_transaction_id">Transaction ID: %1$s</string>
+    <string name="result_reference_id">Reference: %1$s</string>
+    <string name="result_failed_title">Payment failed</string>
+    <string name="result_failed_title_demo">Simulated: payment failed</string>
+    <string name="result_failed_body">The payment of %1$s to %2$s did not go through.</string>
+    <string name="result_unconfirmed_title">We could not confirm this payment</string>
+    <string name="result_unconfirmed_title_demo">Simulated: payment not confirmed</string>
+    <string name="result_unconfirmed_body">We did not get a clear answer about paying %1$s to %2$s. Please check your UPI app or bank messages before trying again, so you do not pay twice.</string>
+
+    <!-- Failure -->
+    <string name="failure_title">Something went wrong</string>
+    <string name="error_microphone">The microphone could not be used. Please try again.</string>
+    <string name="error_mic_permission">VoicePay needs permission to use the microphone. Tap Try again and choose Allow.</string>
+    <string name="error_nothing_heard">I could not hear anything. Please try again.</string>
+    <string name="error_not_understood">Sorry, I could not understand that.</string>
+    <string name="error_contact_not_found">I could not find that person in your contacts.</string>
+    <string name="error_unknown_contact">I could not find %1$s in your contacts. Add them in Contacts, then try again.</string>
+    <string name="error_invalid_payment">Something was wrong with the payment details. Please try again.</string>
+    <string name="error_speech_service">The speech service is not responding. Please try again in a moment.</string>
+    <string name="error_bad_recording">There was a problem with the recording. Please try again.</string>
+    <string name="error_server">The server had a problem. Please try again in a moment.</string>
+    <string name="error_timeout">The server took too long to answer. Please try again.</string>
+    <string name="error_network">Could not reach the server. Check your internet connection and try again.</string>
+    <string name="error_no_upi_app">No UPI app was found on this phone. Install one, such as GPay or PhonePe, to pay.</string>
+    <string name="error_sample_contact">This is a sample contact and cannot receive real money. Add a real contact, or turn on Demo Mode in Settings.</string>
+
+    <!-- Contacts -->
+    <string name="contacts_hint">Tap a person to pay them.</string>
+    <string name="contacts_empty">No contacts yet. Tap “Add contact” below.</string>
+    <string name="contacts_pay_label">Pay %1$s</string>
+    <string name="contacts_sample">Sample contact</string>
+    <string name="delete_contact_title">Delete %1$s?</string>
+    <string name="delete_contact_body">This removes the contact from this phone.</string>
+    <string name="delete_contact_description">Delete %1$s</string>
+    <string name="add_contact">Add contact</string>
+    <string name="add_contact_name">Name</string>
+    <string name="add_contact_vpa">UPI ID</string>
+    <string name="add_contact_vpa_hint">Looks like name@bank, for example ramesh@okaxis</string>
+    <string name="add_contact_error_name">Please enter a name.</string>
+    <string name="add_contact_error_vpa">That does not look like a UPI ID. It should look like name@bank.</string>
+    <string name="add_contact_error_duplicate">A contact with this UPI ID is already saved.</string>
+
+    <!-- Amount entry -->
+    <string name="amount_title_short">Amount</string>
+    <string name="amount_title">How much to pay %1$s?</string>
+    <string name="amount_limit">Up to %1$s</string>
+    <string name="amount_continue">Continue</string>
+    <string name="amount_clear">Clear</string>
+    <string name="amount_backspace">Delete last digit</string>
+</resources>

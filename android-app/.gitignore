@@ -1,0 +1,10 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+
+# The root .gitignore ignores *.jar; the Gradle wrapper jar must be committed.
+!gradle/wrapper/gradle-wrapper.jar
