@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug only: allow plain HTTP so the app can reach a backend running on your laptop
+     (emulator: http://10.0.2.2:3000, phone on the same Wi-Fi: http://<laptop-ip>:3000). -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
